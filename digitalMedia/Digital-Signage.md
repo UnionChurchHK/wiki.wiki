@@ -1,7 +1,7 @@
 # Introduction
 # Concepts
 ## Players
-Players are computers, Raspberry Pi devices, that play content (assets). Typically each Display (TV/Monitor) is connected to its own dedicated player. 
+Players are computers, Raspberry Pi devices, that play content (assets). Typically each Display (TV/Monitor) is connected to its own dedicated player. </details>
 ## Groups
 Groups are a key configuration element inside piSignage and serve three purposes:
 - Using groups, multiple players can be grouped together, allowing to schedule the same content to be played on multiple players at the same time by assigning and scheduling a playlist to a particular group.
