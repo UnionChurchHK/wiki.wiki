@@ -54,5 +54,5 @@ To make a new service bulletin available under the URL http://bulletin.unionchur
   - Click **Save this rule**
 - Click **Publish changes** to activate the updated redirection configuration<br>
   (It takes approximately 45 seconds to activate the new redirection)
-  <details><img width="600" alt="publish-rules" src="https://github.com/user-attachments/assets/bdf36df9-5f63-45e7-90cb-cca92ee9ff8f" /></details>
+  <details><img width="600" alt="publish-rules" src="assets/redirection.io/redirectionIO-publishChanges.png" /></details>
 - Test the [redirection](http://bulletin.unionchurchhk.org) by connecting to http://bulletin.unionchurchhk.org
