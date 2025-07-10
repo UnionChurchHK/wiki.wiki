@@ -17,5 +17,5 @@
 [digital.signage]: Digital-Signage
 [digital.facebook-reel]: Posting-reels-on--Facebook-%26-Instagram--using-Meta-Business-Suite
 [livestream]: Livestream.md
-[infosec.framework]: Information-Security-Framework.md
+[infosec.framework]: Information-Security-Framework
 
