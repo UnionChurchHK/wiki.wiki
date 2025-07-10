@@ -11,6 +11,7 @@ URL redirection, in its simplest form, is a technique that automatically forward
 The magic behind URL redirection primarily happens through a conversation between your web browser (the client) and the website's server. When you type a URL into your browser or click on a link, your browser sends a request to the server that hosts the website. If a redirection has been set up for that specific URL, the server doesn't send back the webpage you requested. Instead, it responds with a special message containing a 3xx HTTP status code and a new URL in the Location header. This 3xx status code is a signal to your browser that the requested page has moved. Your browser then immediately knows to make a new request to the URL provided in the Location header, and it's this new page that ultimately loads.
 
 <img width="600" src="https://github.com/user-attachments/assets/c65f6d5d-b09a-4f8d-a89a-59d910355dda" />
+<img width="600" src="assets/redidection.io/HowURLRedirectionWorks.png" />
 
 ## Operations
 
