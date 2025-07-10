@@ -21,38 +21,38 @@ To make a new service bulletin available under the URL http://bulletin.unionchur
 ### Upload Service Bulletin
 - Login to <https://my.ekklesia360.com>
 - Select **Media Library** in the Media section from the side menu<br>
-  <details><img width="200" alt="Select Media Library" src="assets/redirection.io/ekklesia-mediaLibrary.png" /></details>
+  <details><img width="200" alt="Select Media Library" src="assets/digitalChurchBulletin/ekklesia-mediaLibrary.png" /></details>
 - Click **Add New Media**<br>
-  <details><img width="350" alt="Add New Media" src="assets/redirection.io/ekklesia-addNewMedia.png" /></details>
+  <details><img width="350" alt="Add New Media" src="assets/digitalChurchBulletin/ekklesia-addNewMedia.png" /></details>
 - Upload the PDF Version of the church bulletin<br>
-  <details><img width="350" alt="Upload File" src="assets/redirection.io/ekklesia-uploadPDF.png" /></details>
+  <details><img width="350" alt="Upload File" src="assets/digitalChurchBulletin/ekklesia-uploadPDF.png" /></details>
 
   - Choose the file to be uploaded
   - Set Title & Description
   - Select **Service Bulletin** as category
   - Add keywords as required
   - Click **Save** to upload<br>
-  
+
 - Select the previously uploaded file from the list of media<br>
-  <details><img width="350" alt="image" src="assets/redirection.io/ekklesia-selectMedia.png" /></details>
+  <details><img width="350" alt="image" src="assets/digitalChurchBulletin/ekklesia-selectMedia.png" /></details>
 - Select the link of and copy it to clipboard to configure the redirection service<br>
-  <details><img width="350" alt="Select link" src="assets/redirection.io/ekklesia-getMediaLink.png" /></details>
+  <details><img width="350" alt="Select link" src="assets/digitalChurchBulletin/ekklesia-getMediaLink.png" /></details>
 
 ### Update the URL redirection service
-- Login to <https://redirection.io> 
+- Login to <https://redirection.io>
 - Open the Manager and select **Communications** from the list of available projects<br>
-  <details><img width="250" alt="image18" src="assets/redirection.io/redirectionIO-projects.png" ></details>
+  <details><img width="250" alt="image18" src="assets/digitalChurchBulletin/redirectionIO-projects.png" ></details>
 - Click **Rules** and click the edit icon for the rule **://bulletin.unionchurchhk.org**
-  <details><img width="200" alt="Rules" src="assets/redirection.io/redirectionIO-selectRule.png" ><img width="500" alt"Edit rules" src="assets/redirection.io/redirectionIO-editRule.png" /></details>
+  <details><img width="200" alt="Rules" src="assets/digitalChurchBulletin/redirectionIO-selectRule.png" ><img width="500" alt"Edit rules" src="assets/digitalChurchBulletin/redirectionIO-editRule.png" /></details>
 - Click **Edit Actions** in the section Actions
-  <details><<img width="600" src="assets/redirection.io/redirectionIO-editActions.png" ></details>
+  <details><<img width="600" src="assets/digitalChurchBulletin/redirectionIO-editActions.png" ></details>
   - Paste the link of the new service bulletin under **Target URL**
-    <details><img width="600" src="assets/redirection.io/redirectionIO-saveActions.png" > </details>
+    <details><img width="600" src="assets/digitalChurchBulletin/redirectionIO-saveActions.png" > </details>
 
   - Ensure the Redirection status code is set to **307 Temporary redirection**
   - Click **Save actions**
   - Click **Save this rule**
 - Click **Publish changes** to activate the updated redirection configuration<br>
   (It takes approximately 45 seconds to activate the new redirection)
-  <details><img width="600" alt="publish-rules" src="assets/redirection.io/redirectionIO-publishChanges.png" /></details>
+  <details><img width="600" alt="publish-rules" src="assets/digitalChurchBulletin/redirectionIO-publishChanges.png" /></details>
 - Test the [redirection](http://bulletin.unionchurchhk.org) by connecting to http://bulletin.unionchurchhk.org
