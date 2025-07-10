@@ -3,7 +3,12 @@ height="2.53669072615923in"}
 
 AV/IT Guide
 
-<img src="assets/image4.png">
+<img src="assets/avGuide/Untitled.png">
+<img src="assets/redirection.io/ekklesia-uploadPDF.png" >
+
+
+
+
 > **Contents**
 
 [Connect to the Union Church Guest Network
