@@ -198,7 +198,7 @@ Regular electronic exchange of data with third parties must comply with defined 
 **Purpose**
 Risks related to data exchange with third parties must to be assessed and steps taken to minimise them.
 
-**Scope**
+**Scope**<br>
 Any form of regular exchange of non-public data between Union Church and third parties
 **Compliance with policy**
 
@@ -217,11 +217,11 @@ Any form of regular exchange of non-public data between Union Church and third p
 ### End User Computing
 Development and use of end user computing solutions (e.g. written using Excel, Visual Basic, Access Database, SQL or other self developed applications) has become essential in support of key business processes. Often these solution lack the protection controls that would be expected of such major components that support key business processes. This chapter outlines the minimum requirement these solutions must consider to ensure key business processes using such solutions do not become an operational risk.
 
-**Purpose**
+**Purpose**<br>
 An increasing number of users are using tools such as Excel, Access, Visual
 Basic, report generators, SQL or other self developed applications to support their business processes in their daily work. Often these components become key pieces in critical business processes. Business functions start to depend on such end user solutions and often sensitive as well as indispensable information may be handled by these solutions. Minimum key controls need to implemented for such solutions. The purpose of this policy is to protect PrestigeHealth and users involved in development and implementation of such solutions by taking personal responsibility for implementing measures that address loss of service availability, loss of information, breaches of legal regulations and unauthorised access to confidential/restricted information.
 
-**Scope**
+**Scope**<br>
 All end user computing solutions
 -	that are not part of the regular software development process (with IT Business Partners);
 -	that are relevant for PrestigeHealth business processes, especially for financial statements;
