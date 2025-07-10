@@ -1,1 +1,2 @@
-Welcome to the wiki wiki!
+Welcome to the Union Church Wiki for IT Systems
+
