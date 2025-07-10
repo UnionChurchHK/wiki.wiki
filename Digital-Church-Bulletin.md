@@ -41,13 +41,13 @@ To make a new service bulletin available under the URL http://bulletin.unionchur
 ### Update the URL redirection service
 - Login to <https://redirection.io> 
 - Open the Manager and select **Communications** from the list of available projects<br>
-  <details><img width="250" alt="image18" src="https://github.com/user-attachments/assets/391ac88f-d13d-4fea-92c2-2108121c9ada" /></details>
+  <details><img width="250" alt="image18" src="assets/redirection.io/redirectionIO-projects.png" ></details>
 - Click **Rules** and click the edit icon for the rule **://bulletin.unionchurchhk.org**
-  <details><img width="200" alt="Rules" src="https://github.com/user-attachments/assets/0103429c-4ab9-4267-916a-5ef02adf53ed" /><img width="500" alt"Edit rules" src="https://github.com/user-attachments/assets/b14cb687-76b9-4284-9561-d55f4d2e24df" /></details>
+  <details><img width="200" alt="Rules" src="assets/redirection.io/redirectionIO-selectRule.png" ><img width="500" alt"Edit rules" src="assets/redirection.io/redirectionIO-editRule.png" /></details>
 - Click **Edit Actions** in the section Actions
-  <details><<img width="600" src="https://github.com/user-attachments/assets/ac61f3bd-81d3-4530-94a7-39326045ef16" /></details>
+  <details><<img width="600" src="assets/redirection.io/redirectionIO-editActions.png" ></details>
   - Paste the link of the new service bulletin under **Target URL**
-    <details><img width="600" src="https://github.com/user-attachments/assets/39972464-5843-4208-b6e7-39f45ea02006" /> </details>
+    <details><img width="600" src="assets/redirection.io/redirectionIO-saveActions.png" > </details>
 
   - Ensure the Redirection status code is set to **307 Temporary redirection**
   - Click **Save actions**
