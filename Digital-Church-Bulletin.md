@@ -23,9 +23,9 @@ To make a new service bulletin available under the URL http://bulletin.unionchur
 - Select **Media Library** in the Media section from the side menu<br>
   <details><img width="200" alt="Select Media Library" src="assets/redirection.io/ekklesia-mediaLibrary.png" /></details>
 - Click **Add New Media**<br>
-  <details><img width="350" alt="Add New Media" src="https://github.com/user-attachments/assets/c307025c-9eb5-44a3-9848-e9d9f7aedaa7" /></details>
+  <details><img width="350" alt="Add New Media" src="assets/redirection.io/ekklesia-addNewMedia.png" /></details>
 - Upload the PDF Version of the church bulletin<br>
-  <details><img width="350" alt="Upload File" src="https://github.com/user-attachments/assets/753780ea-e63b-44a3-a9cc-67f02e8966e2" /></details>
+  <details><img width="350" alt="Upload File" src="assets/redirection.io/ekklesia-uploadPDF.png" /></details>
 
   - Choose the file to be uploaded
   - Set Title & Description
