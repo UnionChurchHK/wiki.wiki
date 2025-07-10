@@ -36,7 +36,7 @@ To make a new service bulletin available under the URL http://bulletin.unionchur
 - Select the previously uploaded file from the list of media<br>
   <details><img width="350" alt="image" src="assets/redirection.io/ekklesia-selectMedia.png" /></details>
 - Select the link of and copy it to clipboard to configure the redirection service<br>
-  <details><img width="350" alt="Select link" src="assets/redirection.io/ekklesia-getMediaLink.pdf" /></details>
+  <details><img width="350" alt="Select link" src="assets/redirection.io/ekklesia-getMediaLink.png" /></details>
 
 ### Update the URL redirection service
 - Login to <https://redirection.io> 
