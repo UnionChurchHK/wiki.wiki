@@ -486,8 +486,8 @@ All persons responsible for developing and maintaining IT disaster recovery plan
 
 ### Logging and Monitoring
 Union Church systems are required to maintain sufficient logs and usage records to allow for timely detection as well as the subsequent analysis of malfunctions, abuse and unauthorised access to sensitive data.
-**Purpose**
 
+**Purpose**
 Logging and monitoring are necessary to provide evidence of compliance with laws, regulations and standards and to detect security violations, fraud and other information security problems.
 Comprehensive security event monitoring allows a quick response to violations and helps to prevent further damage.
 
