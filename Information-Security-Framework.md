@@ -124,14 +124,13 @@ Disclosure of information must be carefully controlled. Business and legal requi
 **Scope**
 Handling of Union Church information in electronic (stored or printed) form by users in the office, during travel or home use.
 
-*Classification*
+_Classification_
 To ensure that all information is protected by adequate controls, it must be classified according to the below categories:
 
-| Classification | Description |
-| :-- | :-- |
-|Public|Information is already in the public domain, or whose release to the public is mandatory or intended. |
-|Internal|Information that is not public, confidential or restricted.|
-|Confidential|Information whose unrestricted dissemination could be unlawful, result in competitive disadvantage, monetary loss and/or reputational damage for.<br><br>Examples of confidential information may include: Material subject to non-disclosure agreements; material provided by clients with an expectation of confidential treatment; personnel/HR files; etc.|
+**Restricted** is used for information of the most sensitive nature that can only be accessed by named individuals or that must be specially protected due to privacy laws, regulatory requirements, business purposes or legal restrictions. The most stringent controls must always be placed on all information in this classification.
+**Confidential** is to be used for information that requires special protection from unauthorised disclosure. This includes all information whose disclosure would cause material harm to PresigeHealth. Access to information classified as Confidential is limited to a specific list of individuals denoted by name or job function.
+**Internal** is used for information that is used only within PrestigeHealthto support business processes and that should not be disclosed outside PrestigeHealth. Such information is accessible by all PrestigeHealth users on a needto-know basis.
+**Public** is used for information that does not require any special handling requirements and can be accessed by anyone. Authorisation by Corporate Communications is necessary to release any such information to the public at large.
 
 **Compliance with policy**
 * The information owner, i.e., the internal author/recipient of external information, is responsible for the classification.
@@ -161,7 +160,7 @@ Electronic mail and access to the Internet have become an indispensable ingredie
 Any user who has been provided e-mail or access to internet through Union Church IT systems and applications.
 
 **Compliance with policy**
-* Any information that can be used to gain access to Union Church systems, networks and services, e.g. log-in passwords and other parameters /credentials, must not be sent via e-mail or Internet in readable, i.e. non-encrypted) form.
+* Any information that can be used to gain access to Union Church systems, networks and services, e.g. log-in passwords and other parameters /credentials, must not be sent via e-mail or Internet in readable, i.e. non-encrypted form.
 * The downloading of executable files from the Internet and their subsequent installation on IT systems is forbidden.
 * All messages sent and received via Union Church’s corporate e-mail systems are considered business records and may be retained, archived, accessed and disclosed.
 * Information transmitted via e-mail messages must be handled in accordance with its classification. Some messages may need to be encrypted and some information cannot be transmitted to addresses outside Union Church.
