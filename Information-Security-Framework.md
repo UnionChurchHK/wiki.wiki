@@ -63,7 +63,7 @@ This Information Security framework contains policies on all topics relevant to 
 ### Objectives
 The required actions stated in each policy represents the minimum mandatory protection requirement. The purpose of the framework is to describe the compliance requirements in terms of “what” and not the “how”. Further protection requirements may be added to address new exposures, new or changed business or legal requirements. Additionally, an analysis of exceptions raised may give rise to further additions or amendments.
 
-### Audience and Scope {#audience-and-scope}
+### Audience and Scope
 Each chapter of this framework is applicable to specific target group as outlined in the scope paragraph. It is the responsibility of each person granted access to IT and information assets to understand and comply with the applicable policy compliance requirements in this document and the related standards. Compliance with this policy framework is mandatory for the audience in scope. Non-compliance will be dealt according to the requirements outline in Chapter 1.12
 
 ## General policies for all users
