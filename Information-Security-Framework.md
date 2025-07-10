@@ -36,7 +36,7 @@ Committee of Management
   - [E-Mail and Internet Access](#e-mail-and-internet-access)
   - [Outsourcing and 3rd party service provision](#outsourcing-and-3rd-party-service-provision)
   - [Data exchange with 3rd parties](#data-exchange-with-3rd-parties)
-  - [End User Computing {#end-user-computing}](#end-user-computing-end-user-computing)
+  - [End User Computing](#end-user-computing)
   - [Information Security Incident Management](#information-security-incident-management)
   - [Exception Handling](#exception-handling)
   - [Non-Compliance](#non-compliance)
@@ -214,7 +214,7 @@ Any form of regular exchange of non-public data between Union Church and third p
 * Information classified as confidential must be encrypted for transmission via public networks.
 * The receipt of Confidential information and their completeness must always be confirmed.
 
-### End User Computing {#end-user-computing}
+### End User Computing
 Development and use of end user computing solutions (e.g. written using Excel, Visual Basic, Access Database, SQL or other self developed applications) has become essential in support of key business processes. Often these solution lack the protection controls that would be expected of such major components that support key business processes. This chapter outlines the minimum requirement these solutions must consider to ensure key business processes using such solutions do not become an operational risk.
 
 **Purpose**
