@@ -1,40 +1,40 @@
-**Access Google Drive without network connection or improve performance when accessing large files**  
-**Version:**  
+**jAccess Google Drive without network connection or improve performance when accessing large files**
+**Version:**
 Version 1.0
 
-**Valid from:**  
+**Valid from:**
 11 June 2024
 
-**Audience:**  
-IT Support  
+**Audience:**
+IT Support
 End User
 
-**Owner:**  
+**Owner:**
 Patrick Raths
 
 **Table of Contents**
 
 [1\. Overview	3](#overview)
 
-[2\. Keeping files Off-Line in Google Drive	3](#keeping-files-off-line-in-google-drive)  
-[2.1.	Selecting files or folders for off-line access	3](#selecting-files-or-folders-for-off-line-access)  
+[2\. Keeping files Off-Line in Google Drive	3](#keeping-files-off-line-in-google-drive)
+[2.1.	Selecting files or folders for off-line access	3](#selecting-files-or-folders-for-off-line-access)
 [2.2.	Releasing files/folders from off-line storage	4](#releasing-files/folders-from-off-line-storage)
 
 1. # **Overview** {#overview}
 
-The Google Drive Application gives access to all files stored in Google Drive and allows to collaborate with others while editing files.[^1] By default all data stored in Google Drive is stored in the cloud with the Google Drive Application as an interface into your platforms file browser application.[^2] 
+The Google Drive Application gives access to all files stored in Google Drive and allows to collaborate with others while editing files.[^1] By default all data stored in Google Drive is stored in the cloud with the Google Drive Application as an interface into your platforms file browser application.[^2]
 
 By default, the Google Drive Application automatically keeps all files synchronized with the Cloud by uploading newly created files, download files accessed for the first time, and keeps frequently accessed files cached locally for faster access. However, the downside of having all files stored in the cloud is that when there is no connection to the internet/cloud, or when accessing large files for the first-time access may be slow.
 
-To address these issues, the Google Drive Application offers the ability to keep files “off-line”, retaining a permanent copy of selected files and folders on your local drive and **automatically** keeps them synchronized in the background or when access to the cloud is restored. 
+To address these issues, the Google Drive Application offers the ability to keep files “off-line”, retaining a permanent copy of selected files and folders on your local drive and **automatically** keeps them synchronized in the background or when access to the cloud is restored.
 
 2. # **Keeping files Off-Line in Google Drive** {#keeping-files-off-line-in-google-drive}
 
    1. ## Selecting files or folders for off-line access {#selecting-files-or-folders-for-off-line-access}
 
-You can select for which files and folders you want to retain off-line access by selecting them in the file browser application using the procedure outlined below. 
+You can select for which files and folders you want to retain off-line access by selecting them in the file browser application using the procedure outlined below.
 
-Please note that the extent to which files can be kept offline is restricted by your local storage and thus it is not recommended to simply keep an entire drive available off-line as its content may exceed the amount of available disk space locally. 
+Please note that the extent to which files can be kept offline is restricted by your local storage and thus it is not recommended to simply keep an entire drive available off-line as its content may exceed the amount of available disk space locally.
 
 |  |  |
 | :---- | :---- |
@@ -43,7 +43,7 @@ Please note that the extent to which files can be kept offline is restricted by 
 
 2. ## Releasing files/folders from off-line storage {#releasing-files/folders-from-off-line-storage}
 
-As files made available off-line require space on your local storage it may be required to release some files/folders 
+As files made available off-line require space on your local storage it may be required to release some files/folders
 
 |  |  |
 | :---- | :---- |
