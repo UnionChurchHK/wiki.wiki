@@ -1,3 +1,19 @@
+
+
+
+|Item|Description|
+|:--|:--|
+|Title:||
+|Description:||
+|Keywords:|`Livestream`, `AV`|
+|Audience||
+|Document<br>Type:|`Article`|
+|Author:|Patrick Raths|
+|Created on||
+|Last modifed||
+|Version|
+
+## Overview
 YouTube serves as the streaming platform for livestreams for Union Church. The following YouTube Channels are in use:
 
 | Channel | Handle | Description |
@@ -19,7 +35,7 @@ YouTube serves as the streaming platform for livestreams for Union Church. The f
 
 - **Union Church Event Livestreams**<br>
   For events with livestream that are not be listed on the main YouTube channel, the [Union Church Events](https://www.youtube.com/@UnionChurchEvents) is used
-  
+
 
 
 - **Private Event (Weddings, funerals) Livestreams**<br>
@@ -28,9 +44,9 @@ YouTube serves as the streaming platform for livestreams for Union Church. The f
   - [Schedule a Private Event Livestream][livestream.private-event.schedule]
   - [Broadcast a Private Event Livestream][livestream.private-event.broadcast]
 
-[livestream.services.schedule]: Schedule-(Sunday)-Service-Livestream
-[livestream.services.broadcast]: Broadcast-(Sunday)-Service-Livestream
-[livestream.private-event.schedule]: Schedule-Private-Event-Livestream
-[livestream.private-event.broadcast]: Broadcast-Private-Event-Livestream
-[livestream.uc-event.schedule]: Schedule-UCEvent-Livestream
-[livestream.uc-event.broadcast]: Broadcast-UCEvent-Livestream
+[livestream.services.schedule]: Schedule-a-Church-Service-Livestream
+[livestream.services.broadcast]: Broadcast-a-Church-Service-Livestream
+[livestream.private-event.schedule]: Schedule-a_Private-Event-Livestream
+[livestream.private-event.broadcast]: Broadcast-a-Private-Event-Livestream
+[livestream.uc-event.schedule]: Schedule-a-Church-Event-Livestream
+[livestream.uc-event.broadcast]: Broadcast-a-Church-Event-Livestream

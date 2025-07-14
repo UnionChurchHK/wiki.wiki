@@ -1,34 +1,25 @@
-**jAccess Google Drive without network connection or improve performance when accessing large files**
-**Version:**
-Version 1.0
+# Google Drive:<br><small>Offline Access & Performance Tuning</small>
 
-**Valid from:**
-11 June 2024
+|Item|Description|
+|:--|:--|
+|Title:|Google Drive Offline Access & Performance Tuning|
+|Description:||
+|Keywords:|`Google Drive`, `Performance`|
+|Audience||
+|Document<br>Type:|`Article`,`Tutorial`|
+|Author:|Patrick Raths|
+|Created on||
+|Last modifed||
+|Version|
 
-**Audience:**
-IT Support
-End User
-
-**Owner:**
-Patrick Raths
-
-**Table of Contents**
-
-[1\. Overview	3](#overview)
-
-[2\. Keeping files Off-Line in Google Drive	3](#keeping-files-off-line-in-google-drive)
-[2.1.	Selecting files or folders for off-line access	3](#selecting-files-or-folders-for-off-line-access)
-[2.2.	Releasing files/folders from off-line storage	4](#releasing-files/folders-from-off-line-storage)
-
-1. # **Overview** {#overview}
-
+## Overview
 The Google Drive Application gives access to all files stored in Google Drive and allows to collaborate with others while editing files.[^1] By default all data stored in Google Drive is stored in the cloud with the Google Drive Application as an interface into your platforms file browser application.[^2]
 
 By default, the Google Drive Application automatically keeps all files synchronized with the Cloud by uploading newly created files, download files accessed for the first time, and keeps frequently accessed files cached locally for faster access. However, the downside of having all files stored in the cloud is that when there is no connection to the internet/cloud, or when accessing large files for the first-time access may be slow.
 
 To address these issues, the Google Drive Application offers the ability to keep files “off-line”, retaining a permanent copy of selected files and folders on your local drive and **automatically** keeps them synchronized in the background or when access to the cloud is restored.
 
-2. # **Keeping files Off-Line in Google Drive** {#keeping-files-off-line-in-google-drive}
+1. # **Keeping files Off-Line in Google Drive** {#keeping-files-off-line-in-google-drive}
 
    1. ## Selecting files or folders for off-line access {#selecting-files-or-folders-for-off-line-access}
 

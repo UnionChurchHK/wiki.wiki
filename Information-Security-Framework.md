@@ -1,24 +1,24 @@
 <!-- omit in toc -->
 # Union Church<br><small>Information Security Framework</small>
 
+|Item|Description|
+|:--|:--|
+|Title:|Google Drive Offline Access & Performance Tuning|
+|Description:|This Information Security Framework contains policies on all topics relevant to protecting Information and IT assets of Union Church|
+|Keywords:|`Information Security`|
+|Audience|All users of Union Church Information and IT assets|
+|Document<br>Type:|`Policy`|
+|Author:|Patrick Raths|
+|Created on|03 July 2012|
+|Last modifed||
+|Version|1.0|
+|Approved by|Committee of Management|
+|Valid from|01 August 2012|
+
+---
+
 <!-- omit in toc -->
-**Description:**
-This Information Security Framework contains policies on all topics relevant to protecting Information and IT assets of Union Church
-
-**Version:**
-1.0
-
-**Audience:**
-All users of Union Church Information and IT assets
-
-**Owner:**
-Patrick Raths
-
-**Approved by:**
-Committee of Management
-
-<!-- omit in toc -->
-## Document History
+**Document History**
 | Valid<br>from: | Version | Change, comment |
 | :---- | :---- | :---- |
 | 01 Aug 2012 |1.0|Initial Version|
@@ -45,7 +45,7 @@ Committee of Management
   - [Development, Procurement and Maintenance of IT Systems](#development-procurement-and-maintenance-of-it-systems)
   - [Change Management {#change-management}](#change-management-change-management)
   - [System Administration](#system-administration)
-  - [Protection against Viruses and other malicious software {#protection-against-viruses-and-other-malicious-software}](#protection-against-viruses-and-other-malicious-software-protection-against-viruses-and-other-malicious-software)
+  - [Protection against Viruses and other malicious software](#protection-against-viruses-and-other-malicious-software)
   - [Corporate Network Security {#corporate-network-security}](#corporate-network-security-corporate-network-security)
   - [Remote Access](#remote-access)
   - [Physical Security of Information and IT Systems](#physical-security-of-information-and-it-systems)
@@ -381,8 +381,7 @@ Information must be handled in a manner commensurate with its classification. Th
 * Only authorised persons are allowed to undertake system administration functions.
 * System administration is a significant responsibility and grants the authorised person more extensive rights than a normal user. These rights must be carefully governed and used securely. All such persons performing system administration functions are classed “privileged users”.
 
-### Protection against Viruses and other malicious software {#protection-against-viruses-and-other-malicious-software}
-
+### Protection against Viruses and other malicious software
 All systems and platforms must be protected against infiltration by and the propagation of viruses and other malicious software.
 
 **Purpose**<br>
