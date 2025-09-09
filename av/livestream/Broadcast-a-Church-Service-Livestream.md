@@ -1,4 +1,28 @@
-# Starting and stopping a livestream
+
+
+
+
+## Timeline Sunday Services
+
+### Reflective Communion Service (08:45)
+### Traditional Service (09:45)
+|Time|Description|Remarks|
+|:--|:--|:--|
+
+**09:15
+- Verify inputs
+**09:25**
+- Cue _Service Thumbnail Slide_ as Preview
+- Set _Countdown Cideo_ as Preview
+- Start Stream
+- Start Recording
+
+**09:30**
+-
+
+### Contemporary Service (11:15)
+
+
 ## Start Livestream
 - Load streaming settings for (Sunday) Service Livestream
 - Set program output to intro/sermon slide
